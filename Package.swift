@@ -14,8 +14,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "Kingfisher",
-            url: "https://github.com/vivekm-cloud/spm-server/releases/download/8.6.2-kingfisher/Kingfisher.xcframework.zip",
-            checksum: "eb8494b738b392d3913e2720119ffe1f776c4d2118158f12cdec737793bd7fdd"
+            url: "https://github.com/vivekm-cloud/spm-server/releases/download/kingfisher-8.6.3/Kingfisher.xcframework.zip",
+            checksum: "e821a968caa16845d58caee6535ed1617c20875eb6f054acae3d63853da09596"
         ),
         .binaryTarget(
             name: "Lottie-Static",
